@@ -4,7 +4,7 @@
 
 I build tools that turn scanned Khmer documents into structured data. My work combines object detection, optical character recognition (OCR), and human review.
 
-[Try the OCR challenge](#khmer-ocr-challenge) · [Explore my toolkit](#technical-skills) · [Public repositories](https://github.com/rathchhnoeum-collab?tab=repositories)
+[Try the OCR challenge](#khmer-ocr-challenge) · [Skincare Analysis](#skincare-analysis) · [Explore my toolkit](#technical-skills) · [Public repositories](https://github.com/rathchhnoeum-collab?tab=repositories)
 
 ## Khmer OCR challenge
 
@@ -41,6 +41,10 @@ The quantity should be **៣ (3)**. The extracted digit **៨ (8)** would give a
 4. **Review** flagged cells alongside the scan before exporting to Excel. Discounts and rounding can also explain a mismatch.
 
 </details>
+
+## Skincare Analysis
+
+[Cosmetics API](https://github.com/rathchhnoeum-collab/Project-skincareAnalysis/tree/main/cosmetics-api) · Private repository, access required
 
 ## Technical skills
 
