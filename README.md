@@ -4,7 +4,7 @@
 
 I build tools that turn scanned Khmer documents into structured data. My work combines object detection, optical character recognition (OCR), and human review.
 
-[Try the OCR challenge](#khmer-ocr-challenge) · [Skincare Analysis](#skincare-analysis) · [Explore my toolkit](#technical-skills) · [Public repositories](https://github.com/rathchhnoeum-collab?tab=repositories)
+[Try the OCR challenge](#khmer-ocr-challenge) · [Job Recommendation](#job-recommendation) · [Skincare Analysis](#skincare-analysis) · [Explore my toolkit](#technical-skills) · [Public repositories](https://github.com/rathchhnoeum-collab?tab=repositories)
 
 ## Khmer OCR challenge
 
@@ -39,6 +39,19 @@ The quantity should be **៣ (3)**. The extracted digit **៨ (8)** would give a
 2. **Recognize** the text and convert Khmer digits into numbers for calculation.
 3. **Check** whether quantity × unit price matches the total.
 4. **Review** flagged cells alongside the scan before exporting to Excel. Discounts and rounding can also explain a mismatch.
+
+</details>
+
+## Job Recommendation
+
+[Explore the project](https://github.com/rathchhnoeum-collab/Job-Recommendation) · Python · Flask · Sentence Transformers
+
+Upload a PDF or DOCX resume to see which job listings match your experience. The app extracts skills and compares the resume with job descriptions to rank potential matches.
+
+<details>
+<summary><b>How does the app compare different wording?</b></summary>
+
+Sentence Transformers converts the resume and job descriptions into numerical vectors. Comparing those vectors helps the app recognize related phrases, such as "building dashboards" and "data visualization", even when the words differ.
 
 </details>
 
