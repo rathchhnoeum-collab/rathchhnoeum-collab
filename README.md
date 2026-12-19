@@ -1,22 +1,52 @@
 # Hi, I'm Rath Chhnoeum 👋
 
-**Data Scientist & AI Engineer**
+**Data Scientist & AI Engineer** · Computer Vision · Khmer OCR
 
-I specialize in computer vision, optical character recognition (OCR), and intelligent document processing, with a particular interest in Khmer language technology.
+I build tools that turn scanned Khmer documents into structured data. My work combines object detection, optical character recognition (OCR), and human review.
 
-### 🔭 Areas of Focus
+[Try the OCR challenge](#khmer-ocr-challenge) · [Explore my toolkit](#technical-skills) · [Public repositories](https://github.com/rathchhnoeum-collab?tab=repositories)
 
-- Computer Vision & Object Detection
-- Khmer OCR & Document Understanding
-- Machine Learning & Deep Learning
-- Automated Data Extraction
+## Khmer OCR challenge
 
-### 🛠️ Technical Skills
+**Can you spot the error?** In this fictional receipt, the source line reads **សៀវភៅ × ៣** (books × 3). The OCR system extracted this row.
 
-| Category | Technologies |
-|---|---|
-| Programming | Python, JavaScript, PHP |
-| AI & Computer Vision | YOLO, ONNX Runtime, OCR |
-| Backend | FastAPI |
-| Frontend | React, Next.js |
-| Tools | Git, GitHub, Jupyter Notebook |
+| Item | Quantity | Unit price | Total |
+| :--- | ---: | ---: | ---: |
+| សៀវភៅ | ៨ | 2,000 ៛ | 6,000 ៛ |
+
+<details>
+<summary><b>Show a hint</b></summary>
+
+Divide the total by the unit price. Does the result match the digit in the quantity column?
+
+</details>
+
+<details>
+<summary><b>Reveal the corrected row</b></summary>
+
+The quantity should be **៣ (3)**. The extracted digit **៨ (8)** would give a total of 16,000 ៛.
+
+| Item | Quantity | Unit price | Total |
+| :--- | ---: | ---: | ---: |
+| សៀវភៅ | **៣** | 2,000 ៛ | 6,000 ៛ |
+
+</details>
+
+<details>
+<summary><b>How would I catch this in a real document?</b></summary>
+
+1. **Detect** the table and locate each cell on the scanned page.
+2. **Recognize** the text and convert Khmer digits into numbers for calculation.
+3. **Check** whether quantity × unit price matches the total.
+4. **Review** flagged cells alongside the scan before exporting to Excel. Discounts and rounding can also explain a mismatch.
+
+</details>
+
+## Technical skills
+
+| Area | Tools |
+| :--- | :--- |
+| Computer vision & OCR | Python, YOLO, ONNX Runtime |
+| Data science & machine learning | Python, Jupyter Notebook |
+| APIs & web development | FastAPI, JavaScript, React, Next.js, PHP |
+| Version control | Git, GitHub |
